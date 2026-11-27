@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fábrica de Vídeos</title>
+<meta name="description" content="Ferramenta pessoal que envia e agenda vídeos no próprio canal do YouTube do dono.">
+<style>
+  :root { --fundo:#0A0A0A; --texto:#FFFFFF; --suave:#B8B8B8; --verde:#22C55E; --linha:#262626; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fundo); color:var(--texto); font:17px/1.6 Arial, Helvetica, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 16px 72px; }
+  h1 { font:900 clamp(34px,7vw,52px)/1.05 "Arial Black", Arial, sans-serif; text-transform:uppercase; margin:0 0 16px; }
+  h1 span { color:var(--verde); }
+  h2 { font:900 20px/1.2 "Arial Black", Arial, sans-serif; text-transform:uppercase; margin:40px 0 8px; }
+  p, li { color:var(--suave); }
+  strong { color:var(--texto); }
+  a { color:var(--verde); font-weight:700; }
+  ul { padding-left:20px; }
+  footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--linha); font-size:15px; color:var(--suave); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Fábrica de <span>Vídeos</span></h1>
+  <p><strong>A Fábrica de Vídeos é uma ferramenta pessoal, usada só pelo dono do canal, para publicar os próprios vídeos no YouTube.</strong> Ela roda no computador do dono e não tem servidor, cadastro nem usuários de fora.</p>
+
+  <h2>O que ela faz</h2>
+  <ul>
+    <li>Conecta o canal do YouTube do dono, com a permissão dele dada na tela do Google.</li>
+    <li>Envia vídeos para esse canal com título, descrição, tags, capa, idioma e privacidade.</li>
+    <li>Agenda a publicação usando o horário de publicação do próprio YouTube.</li>
+    <li>Confere título, descrição e capa antes do envio.</li>
+  </ul>
+
+  <h2>Permissões que ela pede</h2>
+  <ul>
+    <li><strong>youtube.upload</strong>: para enviar os vídeos ao canal.</li>
+    <li><strong>youtube.force-ssl</strong>: para ler o nome do canal conectado, pôr a capa e editar os dados dos vídeos enviados.</li>
+  </ul>
+  <p>A ferramenta usa os Serviços de API do YouTube. Ao usá-la, você concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>.</p>
+
+  <h2>Privacidade</h2>
+  <p>Nenhum dado sai do computador do dono, a não ser para o próprio YouTube. Veja a <a href="privacidade.html">Política de Privacidade</a>.</p>
+
+  <footer>Fábrica de Vídeos · <a href="privacidade.html">Política de Privacidade</a></footer>
+</main>
+</body>
+</html>
